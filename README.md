@@ -70,29 +70,7 @@ Docker Compose on Oracle Cloud: app + MySQL + Cloudflare Tunnel
 GitHub Actions CI: Maven build + 15 JUnit tests on every push
 ```
 
----
 
-## 📸 Preview & Screenshots
-
-### Main Page
-![Main page](https://github.com/user-attachments/assets/08d35800-257e-4e52-8bbe-3947d9d9af59)
-
-### Login Page
-![Login page](https://github.com/user-attachments/assets/c342a4a0-c3ab-4841-90ea-816bee120d88)
-
-### Dashboard & Home Page
-![Dashboard and home page](https://github.com/user-attachments/assets/ed8ee36d-4e13-4d6a-a7b9-31a5b24dd143)
-
-### Job Posting Page
-![Job posting page](https://github.com/user-attachments/assets/1399481e-a4d2-4dad-bbff-ca08462e1d2e)
-
-### New Job Posting Page
-![New job posting page](https://github.com/user-attachments/assets/9f81ff9e-f2ed-4fbb-b07e-1ffb3e04e820)
-
-### Profile Page
-![Profile page](https://github.com/user-attachments/assets/ac032a80-a4af-46c5-a5ec-ab33bdf9b10f)
-
----
 
 ## 🧰 Tech Stack
 
